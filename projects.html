@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+   <!-- <link rel="stylesheet" href="C:\Users\dell\OneDrive\Desktop\DEN Internship\fontawesome-free-6.6.0-web\css\all.css"> -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    <nav class="navbar">
+      <div class="logo">Portfolio</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+        </button>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="projects-section">
+    <h2><span>My</span> Projects</h2>
+  
+    <div class="projects-grid" id="projectsGrid">
+      <!-- Project Cards -->
+      <div class="project-card" onclick="openModal(0)">
+        <img src="Projects/portfolio.png" alt="Portfolio Screenshot" />
+        <div class="project-info">
+          <h3>Portfolio Website</h3>
+          <p>Responsive portfolio website built with modern HTML, CSS, and JavaScript. Features light/dark mode and smooth animations.</p>
+        </div>
+        <div class="demo">
+          <a href="index.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+  
+      <div class="project-card" onclick="openModal(1)">
+        <img src="Projects/restaurant.png" alt="Blog Screenshot" />
+        <div class="project-info">
+          <h3>Responsive Blog</h3>
+          <p>Blog layout using HTML and CSS Grid only. No JavaScript required for the responsive layout.</p>
+        </div>
+        <div class="demo">
+          <a href="C:\Users\dell\OneDrive\Desktop\Projects\index4.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card" onclick="openModal(2)">
+        <img src="Projects/my_tunes.png" alt="Blog Screenshot" />
+        <div class="project-info">
+          <h3>Responsive Blog II</h3>
+          <p>Blog layout using CSS Flexbox only. Clean design with responsive breakpoints.</p>
+        </div>
+        <div class="demo">
+          <a href="C:\Users\dell\OneDrive\Desktop\Projects\index5.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hidden Projects -->
+      <div class="project-card hidden" onclick="openModal(3)">
+        <img src="Projects/validation.png" alt="Login System Screenshot" />
+        <div class="project-info">
+          <h3>Login System</h3>
+          <p>Basic login/registration system with form validation using JavaScript.</p>
+        </div>
+        <div class="demo">
+          <a href="C:\Users\dell\OneDrive\Desktop\Projects\index.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card hidden" onclick="openModal(4)">
+        <img src="Projects/application_form.png" alt="Form Validation Screenshot" />
+        <div class="project-info">
+          <h3>Form Validation</h3>
+          <p>Advanced form validation logic with real-time feedback using JavaScript.</p>
+        </div>
+        <div class="demo">
+          <a href="C:\Users\dell\OneDrive\Desktop\lab 5 SOA\index.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+  
+      <div class="project-card hidden" onclick="openModal(5)">
+        <img src="Projects/Tic_Tac_Toe.png" alt="Tic Tac Toe screenshot" />
+        <div class="project-info">
+          <h3>Tic Tac Toe</h3>
+          <p>Fully functional game with win detection and score tracking using HTML, CSS & JavaScript.</p>
+        </div>
+        <div class="demo">
+          <a href="C:\Users\dell\OneDrive\Desktop\Javascript\Landing pages\Proj_3\index.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+  
+      <div class="project-card hidden" onclick="openModal(6)">
+        <img src="Projects/rps.png" alt="Rock Paper Scissors Screenshot" />
+        <div class="project-info">
+          <h3>RPS Game</h3>
+          <p>Rock Paper Scissors game with interactive UI and score tracking using HTML, CSS & JavaScript.</p>
+        </div>
+        <div class="demo">
+          <a href="C:\Users\dell\OneDrive\Desktop\Javascript\Landing pages\Proj_4\index.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card hidden" onclick="openModal(7)">
+        <img src="Projects/analog.jpg" alt="Analog Clock Screenshot" />
+        <div class="project-info">
+          <h3>Analog Clock</h3>
+          <p>Real-time analog clock with smooth animations using CSS and JavaScript.</p>
+        </div>
+        <div class="demo">
+          <a href="C:\Users\dell\OneDrive\Desktop\Javascript\Landing pages\Proj_8\index.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+  
+      <div class="project-card hidden" onclick="openModal(8)">
+        <img src="Projects/todo.png" alt="To-Do App Screenshot" />
+        <div class="project-info">
+          <h3>To-Do App</h3>
+          <p>Interactive task management app with local storage persistence.</p>
+        </div>
+        <div class="demo">
+          <a href="C:\Users\dell\OneDrive\Desktop\DEN Internship\ToDo App\index.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+  
+      <div class="project-card hidden" onclick="openModal(9)">
+        <img src="Projects/Calculator.png" alt="Calculator Screenshot" />
+        <div class="project-info">
+          <h3>Calculator</h3>
+          <p>Simple calculator with basic arithmetic operations using vanilla JavaScript.</p>
+        </div>
+        <div class="demo">
+          <a href="C:\Users\dell\OneDrive\Desktop\DEN Internship\Calculator\index.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card hidden" onclick="openModal(10)">
+        <img src="Projects/crud.png" alt="CRUD App Screenshot" />
+        <div class="project-info">
+          <h3>CRUD Students Record</h3>
+          <p>A simple CRUD student management system with backend logic.</p>
+        </div>
+        <div class="demo">
+          <a href="http://localhost/Lab_Project/SMS/index.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card hidden" onclick="openModal(11)">
+        <img src="Projects/e-comm.png" alt="E-Commerce Screenshot" />
+        <div class="project-info">
+          <h3>Mini e-Commerce</h3>
+          <p>A mini e-commerce website for small shops with backend functionality.</p>
+        </div>
+        <div class="demo">
+          <a href="http://localhost/Lab_Project/eCom/index.html" target="_blank" rel="noopener noreferrer" class="demo-link">
+            <button type="button" class="demo-btn">
+              <i class="fas fa-external-link-alt"></i> DEMO
+            </button>
+          </a>
+        </div>
+      </div>
+    </div>
+  
+    <!-- View More Button -->
+    <div class="view-more-wrapper">
+      <button class="more_btn" onclick="toggleProjects()" id="viewMoreBtn">
+        <i class="fas fa-chevron-down"></i> View More Projects
+      </button>
+    </div>
+  
+    <!-- Modal Popup -->
+    <div class="modal" id="projectModal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h3 id="modalTitle">Project Title</h3>
+        <p id="modalDescription">Project description will appear here.</p>
+        <span id="modalTech" class="tech">HTML, CSS, JavaScript</span>
+      </div>
+    </div>
+  </main>
+  
+ <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 class="footer-logo">Muhammad Waris</h3>
+          <p class="footer-tagline">Full Stack Web Developer — Focused on Frontend</p>
+          <p class="footer-description">Creating beautiful, functional web experiences with modern technologies.</p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#web-design">Web Design</a></li>
+            <li><a href="services.html#frontend">Frontend Development</a></li>
+            <li><a href="services.html#responsive">Responsive Design</a></li>
+            <li><a href="services.html#react">React Development</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Connect With Me</h4>
+          <div class="socials">
+            <a href="https://github.com/waris-072" target="_blank" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/waris-hakro-webdev" target="_blank" aria-label="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="mailto:warishakrow3@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+          <div class="contact-info">
+            <p><i class="fas fa-envelope"></i> warishakrow3@gmail.com </p>
+            <p><i class="fas fa-map-marker-alt"></i> Shikarpur, Pakistan</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="footer-bottom-content">
+          <p>&copy; 2025 Muhammad Waris. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="privacy.html">Privacy Policy</a>
+            <span class="separator">|</span>
+            <a href="terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

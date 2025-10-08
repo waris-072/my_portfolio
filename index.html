@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio - Muhammad Waris</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+   <!-- <link rel="stylesheet" href="C:\Users\dell\OneDrive\Desktop\DEN Internship\fontawesome-free-6.6.0-web\css\all.css"> -->
+
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Portfolio</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+        </button>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero_section">
+      <div class="desc">
+        <p class="greeting">Welcome to my Portfolio...</p>
+        <h1>Hey! <span>I'm</span>
+          <span class="name">
+            <span>M</span><span>u</span><span>h</span><span>a</span><span>m</span><span>m</span><span>a</span><span>d</span>
+            <span> </span>
+            <span>W</span><span>a</span><span>r</span><span>i</span><span>s</span>
+          </span>
+        </h1>
+        <h3>FULL STACK WEB-DEVELOPER</h3>
+        <p class="intro">Hi! I'm a frontend-focused web developer who loves bringing designs to life in the browser. From smooth animations to pixel-perfect layouts, I'm passionate about crafting interfaces that look great and feel even better.</p>
+        <div class="buttons">
+            <a href="MY_CV.pdf" class="btn" download>
+              <i class="fas fa-download"></i> Download CV
+            </a>
+          <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+      <div class="profile_img">
+        <img src="images/profile.png" alt="Muhammad Waris">
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skill_section">
+      <div class="skill_heading">MY SKILLS</div>
+      <div class="skills_desc">
+        <div class="skill_card">
+          <img src="images/ui_ux.jpg" alt="UI/UX">
+          <h2>50%</h2>
+          <div class="progress-bar">
+            <div class="progress" style="width: 50%"></div>
+          </div>
+        </div>
+        <div class="skill_card">
+          <img src="images/html.png" alt="HTML">
+          <h2>90%</h2>
+          <div class="progress-bar">
+            <div class="progress" style="width: 90%"></div>
+          </div>
+        </div>
+        <div class="skill_card">
+          <img src="images/css.jpg" alt="CSS">
+          <h2>85%</h2>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%"></div>
+          </div>
+        </div>
+        <div class="skill_card">
+          <img src="images/javascript.webp" alt="JavaScript">
+          <h2>60%</h2>
+          <div class="progress-bar">
+            <div class="progress" style="width: 60%"></div>
+          </div>
+        </div>
+        <div class="skill_card">
+          <img src="images/react.png" alt="React">
+          <h2>20%</h2>
+          <div class="progress-bar">
+            <div class="progress" style="width: 20%"></div>
+          </div>
+        </div>
+        <div class="skill_card">
+          <img src="images/sql.png" alt="PHP MySQL">
+          <h2>50%</h2>
+          <div class="progress-bar">
+            <div class="progress" style="width: 50%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="featured-projects">
+      <h2 class="section-heading">Featured Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="Projects/portfolio.png" alt="Portfolio Website" class="project-image">
+          <div class="project-info">
+            <h3 class="project-title">Portfolio Website</h3>
+            <p class="project-description">A responsive portfolio website built with modern HTML, CSS, and JavaScript featuring light/dark mode.</p>
+            <div class="project-tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <a href="projects.html" class="project-link">
+              View Project <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="Projects/e-comm.png" alt="E-Commerce Website" class="project-image">
+          <div class="project-info">
+            <h3 class="project-title">E-Commerce Store</h3>
+            <p class="project-description">A fully functional e-commerce website with product listings, cart functionality, and checkout process.</p>
+            <div class="project-tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">PHP</span>
+            </div>
+            <a href="projects.html" class="project-link">
+              View Project <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="Projects/todo.png" alt="Task Manager App" class="project-image">
+          <div class="project-info">
+            <h3 class="project-title">Task Manager App (Todo)</h3>
+            <p class="project-description">A responsive task management application with drag-and-drop functionality and local storage.</p>
+            <div class="project-tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <a href="projects.html" class="project-link">
+              View Project <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="cta-content">
+        <h2 class="cta-heading">Ready to Start Your Project?</h2>
+        <p class="cta-text">Let's work together to bring your ideas to life. I'm available for freelance projects and full-time opportunities.</p>
+        <a href="contact.html" class="cta-button">Get In Touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 class="footer-logo">Muhammad Waris</h3>
+          <p class="footer-tagline">Full Stack Web Developer — Focused on Frontend</p>
+          <p class="footer-description">Creating beautiful, functional web experiences with modern technologies.</p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#web-design">Web Design</a></li>
+            <li><a href="services.html#frontend">Frontend Development</a></li>
+            <li><a href="services.html#responsive">Responsive Design</a></li>
+            <li><a href="services.html#react">React Development</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Connect With Me</h4>
+          <div class="socials">
+            <a href="https://github.com/waris-072" target="_blank" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/waris-hakro-webdev" target="_blank" aria-label="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="mailto:warishakrow3@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+          <div class="contact-info">
+            <p><i class="fas fa-envelope"></i> warishakrow3@gmail.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> Shikarpur, Pakistan</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="footer-bottom-content">
+          <p>&copy; 2025 Muhammad Waris. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="privacy.html">Privacy Policy</a>
+            <span class="separator">|</span>
+            <a href="terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+  </footer>
+  
+  <script src="script.js">
+  </script>
+</body>
+</html>
